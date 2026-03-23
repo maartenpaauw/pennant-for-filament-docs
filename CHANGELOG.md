@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.0 - 2026-03-23
+
+### Added
+
+- Support for Laravel version 13.
+
+### Removed
+
+- Support for Laravel version 11.
+
 ## 2.0.2 - 2026-01-19
 
 ### Added
