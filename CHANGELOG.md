@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.0 - 2026-12-01
+
+### Removed
+
+- Support for PHP version 8.2.
+
 ## 2.1.0 - 2026-03-23
 
 ### Added
