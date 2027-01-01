@@ -101,10 +101,10 @@ support, or want to request a feature, please feel free to contact me at filamen
 
 Pennant for Filament requires the following components:
 
-- PHP `^8.2`
-- Laravel `^11.0` or `^12.0`
-- Laravel Pennant `^1.16`
-- Filament `^4.0`
+- PHP `^8.3`
+- Laravel `^12.11` or `^13.0`
+- Laravel Pennant `^1.18.2`
+- Filament `^4.0` or `^5.0`
 
 Additionally, make sure you have defined at least one feature flag in your project. For more information, refer to the
 official Laravel [documentation](https://laravel.com/docs/12.x/pennant#defining-features).
